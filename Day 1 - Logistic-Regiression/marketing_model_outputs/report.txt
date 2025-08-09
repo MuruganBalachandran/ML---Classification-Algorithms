@@ -1,0 +1,23 @@
+Best Parameters:
+{'clf__C': 0.1, 'clf__penalty': 'l1'}
+
+Feature Importance:
+              feature  coefficient
+1              income     0.495183
+0                 age     0.393527
+2     education_years     0.191264
+4  previous_purchases     0.073213
+3         family_size     0.000000
+
+Classification Report:
+              precision    recall  f1-score   support
+
+ No Purchase       0.67      0.04      0.08        47
+    Purchase       0.77      0.99      0.87       153
+
+    accuracy                           0.77       200
+   macro avg       0.72      0.52      0.47       200
+weighted avg       0.75      0.77      0.68       200
+
+ROC AUC: 0.7274
+Predicted Conversion Rate: 98.50%
